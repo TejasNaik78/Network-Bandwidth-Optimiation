@@ -1,0 +1,19 @@
+Scenario,CapacityReductionPercent,Vertices,Edges,Algorithm,MaximumFlowMbps,ExecutionTimeMs,Iterations,BFSEdgeScans,DFSEdgeScans
+Normal,0,1000,2500,Edmonds-Karp,72,0.703,6,16153,0
+Normal,0,1000,2500,Ford-Fulkerson,72,6.031,72,0,195222
+Normal,0,1000,2500,Dinic,72,1.0222,4,20002,4172
+Moderate congestion,67,1000,2500,Edmonds-Karp,23,0.4776,5,11442,0
+Moderate congestion,67,1000,2500,Ford-Fulkerson,23,3.6374,23,0,63866
+Moderate congestion,67,1000,2500,Dinic,23,1.0658,4,19294,4030
+Heavy congestion,89,1000,2500,Edmonds-Karp,7,0.7905,6,12318,0
+Heavy congestion,89,1000,2500,Ford-Fulkerson,7,0.7366,7,0,17355
+Heavy congestion,89,1000,2500,Dinic,7,1.8051,5,22252,4277
+Normal,0,50,150,Edmonds-Karp,83,0.3144,3,284,0
+Normal,0,50,150,Ford-Fulkerson,83,3.0457,14,0,1575
+Normal,0,50,150,Dinic,83,0.3505,3,903,138
+Moderate congestion,56,50,150,Edmonds-Karp,35,0.1398,3,282,0
+Moderate congestion,56,50,150,Ford-Fulkerson,35,0.7713,11,0,1167
+Moderate congestion,56,50,150,Dinic,35,0.3615,3,891,141
+Heavy congestion,75,50,150,Edmonds-Karp,20,0.1479,3,274,0
+Heavy congestion,75,50,150,Ford-Fulkerson,20,0.6058,8,0,760
+Heavy congestion,75,50,150,Dinic,20,0.3603,3,879,131
